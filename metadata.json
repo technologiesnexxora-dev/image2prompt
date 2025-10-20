@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Vision",
+  "description": "An application that lets users upload an image and instantly generate rich, detailed prompts for AI art, creative writing, and content ideation.",
+  "requestFramePermissions": []
+}

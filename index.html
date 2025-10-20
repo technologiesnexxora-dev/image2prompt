@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Prompt Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'bg-primary': '#0a0f1f', // Deeper navy
+              'bg-secondary': '#1e293b', // slate-800
+              'panel': '#161e3199', // Darker panel with opacity
+              'accent-primary': '#818cf8', // indigo-400
+              'accent-secondary': '#38bdf8', // sky-400
+              'text-primary': '#f8fafc', // slate-50
+              'text-secondary': '#94a3b8', // slate-400
+              'border-color': '#334155', // slate-700
+            },
+            backgroundImage: {
+              'brand-gradient': 'linear-gradient(to right, #818cf8, #38bdf8)',
+            },
+            boxShadow: {
+              'glow': '0 0 20px -5px rgba(129, 140, 248, 0.3)',
+              'glow-lg': '0 0 30px -8px rgba(129, 140, 248, 0.4)',
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "vite": "https://aistudiocdn.com/vite@^7.1.11",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "buffer": "https://aistudiocdn.com/buffer@^6.0.3",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.4",
+    "@playwright/test": "https://aistudiocdn.com/@playwright/test@^1.56.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bg-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
